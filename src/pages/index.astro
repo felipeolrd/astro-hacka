@@ -6,12 +6,18 @@ import '../styles/global.css';
 import Hero from '../components/Hero.astro';
 
 import TestDrawer from "../components/TestDrawer";
+
+import HomePage from "../components/HomePage";
 ---
+
+
+
 
 <html>
   <body>
-    <h1>Drawer Test</h1>
-
+    <HomePage client:load />
+    <h1>Initial page</h1>
     <TestDrawer client:load />
+    <a href="/aboutus">Go to About Page</a>
   </body>
 </html>
